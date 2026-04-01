@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITS335: Superfood Smoothie Bowl</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #fdf2f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Outer Title Square - Matches your berry-pink theme */
+        .header-outer {
+            background-color: #d81b60;
+            padding: 2.5rem 1rem;
+            text-align: center;
+        }
+
+        .header-outer h1 {
+            color: white;
+            margin: 0 0 1.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        /* Inner Content Box - Shadow removed, border-radius updated to 12px */
+        .intro-box {
+            max-width: 800px; 
+            margin: 0 auto; 
+            text-align: justify; 
+            line-height: 1.8; 
+            color: #4a4a4a; 
+            background: #ffffff; 
+            padding: 20px; 
+            border-radius: 12px; /* Updated to match 12px standard */
+            border-left: 5px solid #d81b60; 
+            box-shadow: none; /* Shadow removed as requested */
+        }
+
+        nav {
+            background: #fff;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #d81b60;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .recipe-image {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+            margin-bottom: 20px;
+            border: 4px solid #fce4ec;
+        }
+
+        .ingredient-highlights {
+            display: flex;
+            justify-content: space-around;
+            margin: 25px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .item-circle {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border: 3px dashed; 
+            background-color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .item-circle:hover { transform: scale(1.1); }
+
+        .pitaya { color: #d81b60; border-color: #d81b60; background-color: #fce4ec; }
+        .mango { color: #ffb300; border-color: #ffb300; background-color: #fff8e1; }
+        .coconut { color: #5d4037; border-color: #d7ccc8; background-color: #fafafa; }
+        .kiwi { color: #7cb342; border-color: #7cb342; background-color: #f1f8e9; }
+
+        h2 { color: #d81b60; border-bottom: 2px solid #fce4ec; padding-bottom: 8px; }
+        ul { list-style-type: none; padding: 0; }
+        li { padding: 12px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; }
+        input[type="checkbox"] { width: 18px; height: 18px; margin-right: 15px; accent-color: #d81b60; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { text-align: left; padding: 12px; border: 1px solid #ddd; }
+        th { background-color: #fce4ec; }
+        footer { text-align: center; padding: 40px; color: #777; }
+    </style>
+</head>
+<body>
+
+    <header class="header-outer">
+        <h1>The Modern Smoothie Bowl</h1>
+        <div class="intro-box">
+            <strong style="color: #d81b60;">Why I Love This:</strong> Selected as the centerpiece for my ITS335 portfolio, this Smoothie Bowl represents the intersection of wellness and modern culinary design. It is my favorite recipe because it utilizes simple, raw ingredients to create a complex nutritional profile, making it the ultimate 'brain food' for long study sessions.
+        </div>
+    </header>
+
+    <nav>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#instructions">Instructions</a>
+        <a href="#nutrition">Nutrition</a>
+    </nav>
+
+    <div class="container">
+        <section>
+            <img src="smoothie.jpg" class="recipe-image" alt="Superfood Smoothie Bowl">
+            
+            <div class="ingredient-highlights">
+                <div><div class="item-circle pitaya">Pitaya</div></div>
+                <div><div class="item-circle mango">Mango</div></div>
+                <div><div class="item-circle coconut">Coconut</div></div>
+                <div><div class="item-circle kiwi">Kiwi</div></div>
+            </div>
+
+            <p style="text-align: center; font-style: italic; color: #555;">
+                A blend of fresh pitaya, mango, and coconut for a nutrient-packed start to your day.
+            </p>
+        </section>
+
+        <section id="ingredients">
+            <h2>Ingredients</h2>
+            <ul>
+                <li><input type="checkbox"> 1 cup Frozen Dragon Fruit (Pitaya)</li>
+                <li><input type="checkbox"> 1/2 cup Frozen Mango</li>
+                <li><input type="checkbox"> 1/2 cup Coconut Milk (Unsweetened)</li>
+                <li><input type="checkbox"> 1 scoop Protein Powder (Optional)</li>
+                <li><input type="checkbox"> Toppings: Sliced Kiwi, Granola, Chia Seeds</li>
+            </ul>
+        </section>
+
+        <section id="instructions">
+            <h2>Preparation Steps</h2>
+            <ol>
+                <li>Place frozen fruit and coconut milk into a high-speed blender.</li>
+                <li>Pulse until the mixture reaches a thick, "soft-serve" consistency.</li>
+                <li>Transfer the base into a chilled bowl immediately.</li>
+                <li>Arrange your toppings in straight lines for a professional look.</li>
+            </ol>
+        </section>
+
+        <section id="nutrition">
+            <h2>Nutritional Facts</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                        <th>% Daily Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Protein</td><td>12g</td><td>24%</td></tr>
+                    <tr><td>Fiber</td><td>9g</td><td>36%</td></tr>
+                    <tr><td>Total Carbohydrates</td><td>45g</td><td>15%</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CSU Global | Portfolio Project Milestone [Pedro Garcia]</p>
+    </footer>
+
+</body>
+</html>
